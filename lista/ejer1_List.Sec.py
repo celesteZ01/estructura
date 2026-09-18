@@ -43,7 +43,7 @@ class ListaSecuencial:
         if self.vacia(): #si no hay nada cargado no se puede borrar nada
             print("Lista vacía. mo se puede suprimir")
             return None
-        #La posicion a borrar tiene que ser de 0 hasta __cantidad -1
+        #La posicion a borrar tiene que ser de 0 hasta self__cantidad -1
         if 0 <= pos < self.__cantidad:
             eliminado= self.__arreglo[pos]
             #corrimiento hacia la izquierda usando el indice i
@@ -68,7 +68,7 @@ class ListaSecuencial:
         i= 0
         while i < self.__cantidad and self.__arreglo[i] != elem:
             i += 1
-        if i < self.__cantidad:
+        if i < self.__cantidad and self.__arreglo[i] == elem:
             return i
         return -1
 

@@ -122,7 +122,7 @@ def simulacion():
     atencion_c2=0
         
     #5 horas → 300 minutos
-    for minuto in range (1, 301): #porque 1, 3001 y no 0, 300?
+    for minuto in range (1, 301): 
         #cada 3 min llega un viejito
         if ((minuto % 3) == 0): #si el numero que hay en el for es divisible por 3? o como es esa condición?
             cola.insertar_elem(f"Pensionado llega en el minuto {minuto}")
