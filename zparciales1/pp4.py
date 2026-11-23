@@ -77,7 +77,7 @@ def simulacion(min):
     if not cola.vacia():
         min_llegada= cola.suprimir() #se crea una variable y se le asigna el valor de lo que se va a suprimir? tipo lo que hay en elem
         max_esp= min - min_llegada # se crea otra variable para hacer la resta, si el tiempo es de 300 y la pers llegó en el 120... 300 - 120=180 min esperando... es un ejem
-    else:
+    else: 
         max_esp=0  
     
     #Recorrer toda la cola y ver quien esperó más pero es al pedo porque cola es por orden de llegada.
