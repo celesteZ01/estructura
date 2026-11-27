@@ -1,4 +1,4 @@
-class MonticuloMaximo:
+class MonticuloBin:
     __elementos: list
 
     def __init__(self):
@@ -18,7 +18,7 @@ class MonticuloMaximo:
     def __intercambiar(self, i: int, j: int):
         self.__elementos[i], self.__elementos[j] = (
             self.__elementos[j],
-            self.__elementos[i],
+            self.__elementos[i]
         )
 
     # --- GETTERS Y MÉTODOS DE ESTADO ---

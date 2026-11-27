@@ -39,7 +39,7 @@ class digrafoEnc:
         act= self.__listas[u]
         while act is not None:
             lista.append(act.getVertice())
-            act= act.setSig()
+            act= act.getSig()
         return lista
     
 #---------- operacione exclusivas de digrafo ----------

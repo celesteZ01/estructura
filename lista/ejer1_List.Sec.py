@@ -13,7 +13,7 @@ class ListaSecuencial:
         self.__arreglo= np.array([None]*max, dtype= object) #exclusivamente de numeros np.empty(max, dtype=it)
         
     def vacia (self):
-        return self.__cantidad== 0
+        return self.__cantidad == 0
     
     def llena (self):
         return self.__cantidad == self.__maximo
